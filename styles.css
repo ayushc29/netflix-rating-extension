@@ -1,0 +1,78 @@
+.netflix-ratings-container {
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  font-family: 'Netflix Sans', 'Helvetica Neue', Arial, sans-serif !important;
+  z-index: 10 !important;
+}
+
+.rating-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #ffffff !important;
+  line-height: 1 !important;
+}
+
+.rating-icon {
+  flex-shrink: 0 !important;
+}
+
+.imdb-icon {
+  width: 20px !important;
+  height: 10px !important;
+  filter: none !important;
+}
+
+.rt-icon {
+  width: 16px !important;
+  height: 16px !important;
+  filter: none !important;
+}
+
+.rating-value {
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.imdb-rating .rating-value {
+  color: #f5c518 !important;
+}
+
+.rt-rating .rating-value {
+  color: #fa320a !important;
+}
+
+.rating-loading,
+.rating-no-data,
+.rating-error {
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  opacity: 0.7 !important;
+}
+
+.netflix-ratings-loading {
+  opacity: 0.6 !important;
+}
+
+.netflix-ratings-loading .rating-loading {
+  animation: fade 1.5s ease-in-out infinite;
+}
+
+@keyframes fade {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.8; }
+}
